@@ -9,6 +9,8 @@ session ░░░░░░░░░░ 3% resets 21:30 (in 4h54m) · week ██
 
 In the terminal the bars are coloured: green under 50%, yellow from 50%, red from 80%.
 
+<img src="screenshots/claude-statusline.png" width="640" alt="The two status lines in a terminal">
+
 ## What it shows
 
 | Part | Meaning |
