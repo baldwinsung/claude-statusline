@@ -1,4 +1,13 @@
-# claude-statusline
+<p align="center">
+  <img src="screenshots/banner.png" alt="claude-statusline: Where you are, and how much usage you have left." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/baldwinsung/claude-statusline/actions/workflows/test.yml"><img alt="CI" src="https://github.com/baldwinsung/claude-statusline/actions/workflows/test.yml/badge.svg"></a>
+  <img alt="bash and jq" src="https://img.shields.io/badge/bash-%2B%20jq-4EAA25">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-status%20line-D97757">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-8957e5"></a>
+</p>
 
 A two-line status line for [Claude Code](https://code.claude.com) that shows where you are and how much of your usage you have left, at a glance.
 
