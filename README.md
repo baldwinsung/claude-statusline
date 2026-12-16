@@ -35,15 +35,13 @@ The `session` and `week` line appears only on plans that report usage limits (Cl
 
 ## Install
 
-You need `bash` and `jq`. macOS 15 and later ship `jq`; otherwise `brew install jq` or `apt install jq`.
+You need `bash` and `jq`. macOS 15 and later ship `jq`; otherwise `apt install jq`, `apk add jq` or `brew install jq`.
 
-```bash
-git clone https://github.com/baldwinsung/claude-statusline.git
-cd claude-statusline
-./install.sh
+```sh
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/claude-statusline/main/install.sh | sh
 ```
 
-`install.sh` copies the script to `~/.claude/statusline.sh` and sets `statusLine` in `~/.claude/settings.json`, keeping your other settings and saving a timestamped backup first. Send a message in Claude Code and the status line appears.
+The installer downloads `statusline.sh` to `~/.claude/statusline.sh` and sets `statusLine` in `~/.claude/settings.json`, keeping your other settings and saving a timestamped backup first. Send a message in Claude Code and the status line appears.
 
 ### Or by hand
 
